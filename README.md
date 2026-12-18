@@ -2,13 +2,11 @@
 
 <img src="titanium-heading.svg" width="720" alt="Saksham Sinha — Agentic AI Architect, LLM Orchestration, Autonomous Multi-Agent Systems">
 
-
-
 </div>
 
 <br>
 
-## 👋 Who Am I
+## `Who_am_i`
 
 `about.yaml`
 
@@ -39,18 +37,16 @@ driven_by: >
 
 <br>
 
-##  `Focus_areas`
+## `Focus_areas`
 
 <div align="center">
 
-|  |  |  |
-|:---:|:---:|:---:|
-|  &nbsp;Agentic AI |  &nbsp;Autonomous Workflows |  &nbsp;LLM Orchestration |
-|  &nbsp;Quantitative Systems |  &nbsp;Agentic Eval |  &nbsp;LLM Gateways |
+`Agentic AI` · `Autonomous Workflows` · `LLM Orchestration`  
+`Quantitative Systems` · `Agentic Eval` · `LLM Gateways`
 
 </div>
 
-##  `Architecture_experience`
+## `Architecture_experience`
 
 ```
 ▸ Designing deterministic agent loops
@@ -61,7 +57,7 @@ driven_by: >
 
 <br>
 
-##  `Tech_Stack`
+## `Tech_Stack`
 
 <div align="center">
 
@@ -73,7 +69,7 @@ driven_by: >
 ![scikit--learn](https://img.shields.io/badge/scikit--learn-F5A623?style=flat-square&logo=scikit-learn&logoColor=0d1117)
 ![Pandas](https://img.shields.io/badge/Pandas-F5A623?style=flat-square&logo=pandas&logoColor=0d1117)
 ![NumPy](https://img.shields.io/badge/NumPy-F5A623?style=flat-square&logo=numpy&logoColor=0d1117)
-![MLflow](https://img.shields.io/badge/MLflow-F5A623?style=flat-square&logo=numpy&logoColor=0d1117)
+![MLflow](https://img.shields.io/badge/MLflow-F5A623?style=flat-square&logo=mlflow&logoColor=0d1117)
 ![Supabase](https://img.shields.io/badge/Supabase-F5A623?style=flat-square&logo=supabase&logoColor=0d1117)
 ![PowerShell](https://img.shields.io/badge/PowerShell-F5A623?style=flat-square&logo=powershell&logoColor=0d1117)
 
@@ -81,7 +77,7 @@ driven_by: >
 
 <br>
 
-##  `Analytics`
+## `Analytics`
 
 <div align="center">
 
@@ -102,27 +98,9 @@ driven_by: >
   <img src="https://streak-stats.demolab.com/?user=Saksham-s-2024&hide_border=true&background=0D1117&ring=F5A623&fire=F5A623&currStreakLabel=F5A623" width="65%">
 </picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Saksham-s-2024&bg_color=0D1117&color=F5A623&line=F5A623&point=E6EDF3&area=true&area_color=F5A623&hide_border=true">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Saksham-s-2024&bg_color=FFFFFF&color=B8860B&line=B8860B&point=1F2328&area=true&area_color=B8860B&hide_border=true">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Saksham-s-2024&bg_color=0D1117&color=F5A623&line=F5A623&point=E6EDF3&area=true&area_color=F5A623&hide_border=true" width="92%">
-</picture>
-
 </div>
 
-##  `Trophies`
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy.vercel.app/?username=Saksham-s-2024&theme=flat&no-frame=true&row=1&column=6&title-color=F5A623&icon-color=F5A623&text-color=c9d1d9&background=0D1117">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-trophy.vercel.app/?username=Saksham-s-2024&theme=flat&no-frame=true&row=1&column=6&title-color=B8860B&icon-color=B8860B&text-color=24292e&background=FFFFFF">
-  <img src="https://github-profile-trophy.vercel.app/?username=Saksham-s-2024&theme=flat&no-frame=true&row=1&column=6&title-color=F5A623&icon-color=F5A623&text-color=c9d1d9&background=0D1117" width="92%">
-</picture>
-
-</div>
-
-##  `Contribution_graph`
+## `Contribution_graph`
 
 <div align="center">
 
@@ -131,8 +109,6 @@ driven_by: >
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Saksham-s-2024/Saksham-s-2024/output/github-contribution-grid-snake.svg">
   <img src="https://raw.githubusercontent.com/Saksham-s-2024/Saksham-s-2024/output/github-contribution-grid-snake-dark.svg" width="92%" alt="snake animation">
 </picture>
-
-<sub>✨ powered by <a href="https://github.com/Platane/snk">Platane/snk</a> — activates once the matching GitHub Action is added to this repo.</sub>
 
 </div>
 
