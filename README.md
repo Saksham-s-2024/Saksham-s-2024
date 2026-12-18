@@ -60,6 +60,8 @@ driven_by: >
 ▸ Structured reasoning pipelines
 ```
 
+<p align="center"><img src="divider-engraved.svg" width="100%" alt=""></p>
+
 <h2 align="center"><code>Tech_Stack</code></h2>
 
 <div align="center">
@@ -89,6 +91,8 @@ driven_by: >
 <img src="https://img.shields.io/badge/PowerShell-000000?style=for-the-badge" alt="PowerShell">
 
 </div>
+
+<p align="center"><img src="divider-dots.svg" width="100%" alt=""></p>
 
 <h2 align="center"><code>Analytics</code></h2>
 
