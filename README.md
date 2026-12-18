@@ -22,16 +22,15 @@ about: >
   systems — from dynamic tool-calling pipelines to multi-agent reasoning loops.
 
 currently_building: >
-  A multi agentic architecture project envolving fine-tuned multiple end-to-end
-  deployed agents. Major project: "EEG based Motor Imagery classification" —
-  decodes human brain signals, recorded during the mental imagination of a
-  physical movement, into specific computer commands for Brain-Computer
-  Interfaces (BCIs).
+  Talent Market Scout — a human-in-the-loop LangGraph agent that turns a hiring
+  request into an evidence-backed talent market brief from real Adzuna job
+  postings.
 
 previously: >
-  DalalStreet AI — a quantitative platform delivering real-time trend
-  forecasting and automated risk assessment architectures for financial
-  markets. 
+  EEG-based Motor Imagery Classification — a Brain-Computer Interface framework
+  that decodes brain signals recorded during imagined movements into computer
+  commands, using CSP spatial filtering, a PyTorch EEGNet model, and a
+  low-latency ONNX REST API.
 
 driven_by: >
   Rapid execution, AI-driven development workflows, and pushing the
