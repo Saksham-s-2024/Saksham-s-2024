@@ -47,7 +47,7 @@ Computer Science undergraduate specializing in Agentic AI, LLM orchestration, an
 ▸ Structured reasoning pipelines
 ```
 
-<p align="center"><img src="divider-engraved.svg" width="100%" alt=""></p>
+<p align="center"><img src="divider-nebula.png" width="100%" alt=""></p>
 
 <h2 align="center"><code>Tech_Stack</code></h2>
 
