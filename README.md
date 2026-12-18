@@ -11,32 +11,19 @@
 
 <h2 align="center"><code>Who_am_i</code></h2>
 
-`about.yaml`
+<img src="about-engraved.svg" align="right" width="300" alt="">
 
-```yaml
-role: Agentic AI Architect & LLM Orchestration Engineer
+**Agentic AI Architect & LLM Orchestration Engineer**
 
-about: >
-  Computer Science undergraduate specializing in Agentic AI, LLM orchestration,
-  and autonomous multi-agent architectures. My work focuses on building robust
-  workflows that turn raw model intelligence into deterministic, goal-driven
-  systems — from dynamic tool-calling pipelines to multi-agent reasoning loops.
+Computer Science undergraduate specializing in Agentic AI, LLM orchestration, and autonomous multi-agent architectures. My work focuses on building robust workflows that turn raw model intelligence into deterministic, goal-driven systems — from dynamic tool-calling pipelines to multi-agent reasoning loops.
 
-currently_building: >
-  Talent Market Scout — a human-in-the-loop LangGraph agent that turns a hiring
-  request into an evidence-backed talent market brief from real Adzuna job
-  postings.
+**Currently building:** Talent Market Scout — a human-in-the-loop LangGraph agent that turns a hiring request into an evidence-backed talent market brief from real Adzuna job postings.
 
-previously: >
-  EEG-based Motor Imagery Classification — a Brain-Computer Interface framework
-  that decodes brain signals recorded during imagined movements into computer
-  commands, using CSP spatial filtering, a PyTorch EEGNet model, and a
-  low-latency ONNX REST API.
+**Previously:** EEG-based Motor Imagery Classification — a Brain-Computer Interface framework that decodes brain signals recorded during imagined movements into computer commands, using CSP spatial filtering, a PyTorch EEGNet model, and a low-latency ONNX REST API.
 
-driven_by: >
-  Rapid execution, AI-driven development workflows, and pushing the
-  boundaries of autonomous systems.
-```
+**Driven by:** Rapid execution, AI-driven development workflows, and pushing the boundaries of autonomous systems.
+
+<br clear="right">
 
 <h2 align="center"><code>Focus_areas</code></h2>
 
